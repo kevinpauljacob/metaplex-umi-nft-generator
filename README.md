@@ -1,7 +1,3 @@
-Here’s a cleaned up, well-structured, and more professional version of your README with consistent formatting, clearer instructions, and proper Markdown style:
-
----
-
 # Metaplex UMI NFT Generator
 
 This project allows you to create an NFT collection and mint NFTs into that collection on the Solana blockchain using the **Metaplex UMI** framework.
